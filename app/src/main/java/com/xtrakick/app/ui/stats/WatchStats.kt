@@ -442,6 +442,7 @@ object WatchStats {
         return result
     }
 
+    @Suppress("LoopWithTooManyJumpStatements")
     private fun computeStreaks(days: JSONObject): Pair<Int, Int> {
         val activeSet = HashSet<String>()
         val iter = days.keys()
@@ -481,6 +482,7 @@ object WatchStats {
         return current to maxOf(best, current)
     }
 
+    @Suppress("LoopWithTooManyJumpStatements")
     private fun accumulateNested(
         source: JSONObject,
         allowedKeys: Set<String>?,

@@ -1679,6 +1679,7 @@ class MainActivity : BaseStateActivity() {
 
 //Player methods
 
+    @Suppress("ComplexCondition")
     private fun startPlayer(fragment: PlayerFragment) {
         videoOpenJob?.cancel()
         videoOpenJob = null

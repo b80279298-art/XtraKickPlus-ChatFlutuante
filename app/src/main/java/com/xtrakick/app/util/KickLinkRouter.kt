@@ -86,6 +86,7 @@ object KickLinkRouter {
         return pathOnly.endsWith(".m3u8") || beforeFragment.contains(".m3u8")
     }
 
+    @Suppress("ComplexCondition")
     fun parseDirectOrKick(rawInput: String?): KickLink? {
         val candidate = extractUrlFromText(rawInput) ?: return null
         if (isDirectHlsUrl(candidate)) {
